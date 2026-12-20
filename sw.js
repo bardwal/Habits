@@ -1,5 +1,5 @@
 // Service worker: aplikacja działa bez internetu, a nowe wersje pobiera w tle.
-const CACHE = 'nawyki-v0.1.0';
+const CACHE = 'nawyki-v0.2.0';
 const ASSETS = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 
