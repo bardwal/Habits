@@ -1,5 +1,7 @@
 # Nawyki
 
+**Aplikacja: https://bardwal.github.io/Habits/** (wielkość liter ma znaczenie)
+
 Prosta aplikacja na telefon (Android) do śledzenia nawyków:
 
 - **Papierosy – tryb „rzucam”**: przycisk *Zapaliłem* (z wyborem sytuacji: kawa, stres, …),
@@ -13,7 +15,7 @@ Wszystkie dane zostają w telefonie (pamięć przeglądarki). Nic nie jest wysy�
 
 ## Instalacja na telefonie
 
-1. Otwórz adres aplikacji w Chrome na Androidzie.
+1. Otwórz https://bardwal.github.io/Habits/ w Chrome na Androidzie.
 2. Menu ⋮ → **Zainstaluj aplikację** / **Dodaj do ekranu głównego**.
 
 ## Technicznie
